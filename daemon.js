@@ -119,6 +119,8 @@ class Discord {
           this.onReady();
         } else if (data.evt === 'ERROR') {
           log('discord: ошибка', body);
+        } else if (data.cmd === 'SET_ACTIVITY' && process.env.CLAUDE_RPC_DEBUG) {
+          log('discord: принял', body.slice(0, 600));
         }
       } else if (op === 2) {
         log('discord: закрыл соединение', body);
