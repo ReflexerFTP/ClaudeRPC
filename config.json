@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "clientId": "",
+  "assetBase": "https://raw.githubusercontent.com/ReflexerFTP/ClaudeRPC/main/assets",
+  "assetVersion": "1",
+  "timer": "session",
+  "showContext": true,
+  "idleAfterSec": 90,
+  "sleepAfterSec": 600,
+  "exitAfterSec": 120,
+  "buttons": [
+    { "label": "Что такое Claude Code?", "url": "https://claude.com/claude-code" }
+  ]
+}
