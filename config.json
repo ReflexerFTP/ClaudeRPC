@@ -2,7 +2,7 @@
   "enabled": true,
   "clientId": "1577794978388639764",
   "assetBase": "https://raw.githubusercontent.com/ReflexerFTP/ClaudeRPC/main/assets",
-  "assetVersion": "1",
+  "assetVersion": "2",
   "timer": "session",
   "showContext": true,
   "idleAfterSec": 90,
